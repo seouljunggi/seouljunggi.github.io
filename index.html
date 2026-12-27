@@ -188,6 +188,46 @@
       border-radius: 12px;
       border: 1px solid var(--border);
     }
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .work-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fafbfc;
+    }
+    .work-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #eceff3;
+    }
+    .work-body {
+      padding: 12px 14px 14px;
+    }
+    .work-card h3 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+    .work-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    @media (max-width: 720px) {
+      .works-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .work-card h3 { font-size: 14px; }
+      .work-card p { font-size: 12px; }
+    }
+    @media (max-width: 430px) {
+      .works-grid { grid-template-columns: 1fr; }
+    }
     footer {
       text-align: center;
       color: var(--muted);
@@ -222,6 +262,75 @@
         <article class="item">
           <h3>악세사리 · 소모품 도소매</h3>
           <p>지게차 및 건설장비 안전장비, 악세사리, 소모품 공급 (단품 및 다수 물량 상담)</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>현장 출장 정비 사례</h2>
+      <div class="works-grid">
+        <article class="work-card">
+          <img src="images/work-01-fan-solenoid.jpg" width="989" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 유압 냉각팬 솔레노이드 밸브 점검 (Wandfluh 24V 밸브 블록 현장 점검)" />
+          <div class="work-body">
+            <h3>유압 냉각팬 솔레노이드 밸브 점검</h3>
+            <p>Wandfluh 24V 솔레노이드 밸브 블록을 현장에서 점검하는 모습입니다. 붉은 표시는 점검 부위를 표시한 것입니다.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="images/work-02-cooling-fan-unit.jpg" width="900" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 라디에이터·냉각팬 어셈블리 현장 개방 점검" />
+          <div class="work-body">
+            <h3>라디에이터 · 냉각팬 어셈블리 현장 개방 점검</h3>
+            <p>지게차 후면 쿨링팬 어셈블리를 개방해 팬과 유압 라인을 확인하는 현장입니다.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="images/work-03-hub-studs.jpg" width="900" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 드라이브 액슬 휠 허브·스터드 볼트 점검" />
+          <div class="work-body">
+            <h3>드라이브 액슬 휠 허브 · 스터드 볼트 점검</h3>
+            <p>휠 허브 스터드 볼트의 상태와 오일 누유 흔적을 확인하는 모습입니다.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="images/work-04-engine-bay.jpg" width="900" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 두산 디젤 지게차 엔진룸·헤드 계통 분해" />
+          <div class="work-body">
+            <h3>두산 디젤 지게차 엔진룸 · 헤드 계통 분해</h3>
+            <p>두산 디젤 지게차 엔진룸에서 로커암 커버를 탈거하고 헤드 계통을 점검하며, 흡기구에 이물질이 들어가지 않도록 종이타월로 막아 둔 현장입니다.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="images/work-05-planetary-gear.jpg" width="900" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 유성기어 허브 캐리어·오링 씰 분해 점검" />
+          <div class="work-body">
+            <h3>유성기어 허브 캐리어 · 오링 씰 분해 점검</h3>
+            <p>유성기어 허브 캐리어를 분해해 기어 마모 상태와 대형 오링 씰을 점검하는 모습입니다.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="images/work-06-intake-manifold.jpg" width="900" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 흡기 매니폴드·가스켓·고압 연료라인 탈거" />
+          <div class="work-body">
+            <h3>흡기 매니폴드 · 가스켓 · 고압 연료라인 탈거</h3>
+            <p>흡기 매니폴드와 가스켓, 고압 연료라인을 탈거해 인젝터·연료 레일 및 매니폴드 계통을 점검하는 현장입니다.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="images/work-07-cylinder-head.jpg" width="900" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 디젤 엔진 실린더 헤드·로커암 상부 점검" />
+          <div class="work-body">
+            <h3>디젤 엔진 실린더 헤드 · 로커암 상부 점검</h3>
+            <p>실린더 헤드 상부를 개방해 로커암·밸브·스프링·인젝터 주변의 오일 상태를 확인하고, 이물질 유입을 막아 둔 모습입니다.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="images/work-08-coolant-hose-1.jpg" width="900" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 냉각·인터쿨러 호스 탈거 점검" />
+          <div class="work-body">
+            <h3>냉각 · 인터쿨러 호스 탈거 점검</h3>
+            <p>탈거한 냉각·인터쿨러 호스의 외관과 경화·균열 여부를 확인하는 모습입니다.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="images/work-09-coolant-hose-2.jpg" width="900" height="1200" loading="lazy" alt="서울중기 서울 지게차 출장 정비 — 냉각·흡기 호스 밴드부 상태 확인" />
+          <div class="work-body">
+            <h3>냉각 · 흡기 호스 밴드부 상태 확인</h3>
+            <p>호스 양단의 클램프와 연결부 변형·손상 여부를 점검하는 모습입니다.</p>
+          </div>
         </article>
       </div>
     </section>

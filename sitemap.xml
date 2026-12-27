@@ -1,9 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://seouljunggi.github.io/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/card.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-01-fan-solenoid.jpg</image:loc>
+      <image:title>유압 냉각팬 솔레노이드 밸브 점검</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — Wandfluh 24V 솔레노이드 밸브 블록 현장 점검</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-02-cooling-fan-unit.jpg</image:loc>
+      <image:title>라디에이터 · 냉각팬 어셈블리 현장 개방 점검</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — 지게차 후면 쿨링팬 개방 및 유압 라인 확인</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-03-hub-studs.jpg</image:loc>
+      <image:title>드라이브 액슬 휠 허브 · 스터드 볼트 점검</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — 오일 누유 흔적 및 스터드 상태 확인</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-04-engine-bay.jpg</image:loc>
+      <image:title>두산 디젤 지게차 엔진룸 · 헤드 계통 분해</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — 로커암 커버 탈거 및 흡기구 이물질 유입 방지 조치</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-05-planetary-gear.jpg</image:loc>
+      <image:title>유성기어 허브 캐리어 · 오링 씰 분해 점검</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — 기어 마모 상태 및 대형 오링 씰 교체 점검</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-06-intake-manifold.jpg</image:loc>
+      <image:title>흡기 매니폴드 · 가스켓 · 고압 연료라인 탈거</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — 인젝터·연료 레일 및 매니폴드 분해 점검</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-07-cylinder-head.jpg</image:loc>
+      <image:title>디젤 엔진 실린더 헤드 · 로커암 상부 점검</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — 밸브·스프링·인젝터 주변 오일 상태 및 이물질 차단</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-08-coolant-hose-1.jpg</image:loc>
+      <image:title>냉각 · 인터쿨러 호스 탈거 점검</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — 탈거 후 호스 외관 및 경화·균열 여부 확인</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://seouljunggi.github.io/images/work-09-coolant-hose-2.jpg</image:loc>
+      <image:title>냉각 · 흡기 호스 밴드부 상태 확인</image:title>
+      <image:caption>서울중기 서울 지게차 출장 정비 — 호스 양단 클램프·연결부 변형 및 손상 여부 점검</image:caption>
+    </image:image>
   </url>
 </urlset>
